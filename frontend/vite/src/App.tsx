@@ -112,7 +112,7 @@ function App() {
           </ul>
         </div>
       </section>
-
+<div></div>
       <div className="ticks"></div>
       <section id="spacer"></section>
     </>
@@ -120,3 +120,4 @@ function App() {
 }
 
 export default App
+ 
